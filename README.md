@@ -3,7 +3,6 @@
 Windows / macOS 桌面效率工具。把桌面分组、闹钟日程、专注、云笔记、常用语、截图收进一个面板。
 
 **官网**：https://www.work1024.com/
-**英文站**：https://www.work1024.com/en/
 **下载**：https://www.work1024.com/download/
 
 ![抓手工作台](https://www.work1024.com/img/about/overview-1080.webp)
